@@ -264,7 +264,7 @@ def build_recruit_text():
 
 # ジャンルの出やすさ(数が多いほど出やすい)
 GENRE_WEIGHTS = {
-    "spot_pickup": 4,  # 拠点の紹介
+    "spot_pickup": 2,  # 拠点の紹介
     "topic": 4,        # こども食堂・フードバンクなどの豆知識・季節の話題
     "city_info": 1,    # 市町村ごとの件数
     "stats": 1,        # 掲載数
